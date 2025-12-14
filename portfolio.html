@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <style>
+        header{
+            background-color: rgb(37, 35, 35);
+            color:white;
+            text-align: center;
+            padding-top: 20px;
+            padding-bottom: 25px; 
+            border-top-left-radius: 8px;
+        }
+
+        nav{
+            background-color: grey;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration: none;
+            margin-right: 30px;
+            border-radius: 5px;
+            
+        }
+
+        nav a:hover{
+            background-color: rgb(146, 143, 143);
+            color:rgb(11, 11, 11);
+            padding-top: 5px;
+            padding-bottom: 5px;
+            padding-right: 5px;
+            padding-left: 5px;
+            transition-duration:all 0.3s;
+            cursor:pointer;
+
+        }
+
+        .abo{
+            font-family: sans-serif;
+            font-size: 30px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .about p{
+            text-align: center;
+            font-size: 17px;
+            font-family:Arial, sans-serif;
+        }
+
+        .skills h2{
+            margin-top: 60px;
+            font-size: 30px;
+            text-align: center;
+            font-weight: 600;
+
+        }
+
+        .skills ul{
+            padding-top: 20px;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .skills li{
+            margin-left: 20px;
+            text-align: center;
+            border-radius: 3px;
+            background-color: gainsboro;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-bottom: 10px;
+            padding-top:10px;
+            font-size: 20px;
+        }
+
+        .projects h2{
+            text-align: center;
+            margin-top: 60px;
+            margin-bottom:70px;;
+            font-size: 30px;
+        }
+        .project{
+            border-radius: 5px;
+            background-color: rgb(222, 217, 217);
+            padding-bottom: 5px;
+            padding-top: 5px;
+            margin-left: 5px;
+        }
+        .project h3,
+        .project p{
+            margin-left: 8px;
+        }
+
+        .project1{
+            margin-top: 10px;
+            border-radius: 5px;
+            background-color: rgb(222, 217, 217);
+            padding-bottom: 5px;
+            padding-top: 5px;
+            margin-left: 5px;
+        }
+
+        .contact{
+            font-size: 30px;
+            text-align: center;
+            margin-top: 60px;
+        }
+        .contact1{
+            font-size: 18px;
+            text-align:center;
+        }
+
+        .ph{
+            text-align: center;          
+        }
+
+        .last{
+            background-color: rgb(28, 26, 26);
+            text-align: center;
+            color:whitesmoke;
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+            @media (max-width: 600px) {
+
+    .skills li{
+        font-size: 16px;
+        margin-left: 10px;
+        margin-bottom: 10px;
+    }
+
+}
+    @media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>B.ParthaSaradhi Reddy</h1>
+        <p>Student |Aspiring Web Developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="about">
+        <h2 class="abo">About Me</h2>
+        <p>
+            Hello! I am learning HTML and CSS. This is my first simple portfolio website.I want to 
+            <br>
+            become a web developer and build real-world projects.
+        </p>
+    </section>   
+    <section id="skills" class="skills">
+        <h2>My Skills</h2>
+        
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Basic JavaScript</li>
+            <li>C Programming</li>
+
+        </ul>
+    </section> 
+<section id="projects" class="projects">
+
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>Simple Portfolio</h3>
+        <p style="margin-left: 13px;">A basic personal portfolio website using HTML and CSS</p>
+
+    </div>
+
+    <div class="project1">
+        <h3 style="margin-left: 8px;">College Mini Project</h3>
+        <p style="margin-left: 13px;">Worked on a small academic project using C language</p>
+
+    </div>
+
+
+</section>
+
+<h2 id="contact"class="contact">Contact Me</h2>
+<p class="contact1"><label>Email:</label>parthasaradhi.dev@gmail.com <br></p>
+<p class="ph">Phone:Available on request</p>
+<footer>
+    <div class="last">
+      <h3>© 2025 B.Parthasaradhi| All Rights Reserved</h3>  
+    </div>
+</footer>
+</body>
+</html>
